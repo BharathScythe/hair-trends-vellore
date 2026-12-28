@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://hair-trends-vellore.pages.dev/sitemap.xml
